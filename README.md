@@ -119,7 +119,7 @@ Personal finance advisor built with **Google ADK** and **Gemini**, running three
 - Computes a 0–100 **financial health score** and renders interactive Plotly charts in a Streamlit app
 `Python` `Google ADK` `Gemini` `Streamlit` `Plotly` `Pydantic`
 
-### 🔬 [Self-Supervised Spectral Foundation Modelling for Multi-Gas FTIR Sensing](https://github.com/MichaelHany23/Self-supervised-spectral-Foundation-Modelling-for-Multi-Gas-FTIR-Sensing)
+### 🔬 Self-Supervised Spectral Foundation Modelling for Multi-Gas FTIR Sensing
 Self-supervised foundation modelling of FTIR spectra for multi-gas sensing.
 `Python` `Self-supervised learning` `Deep learning`
 
